@@ -1,0 +1,188 @@
+/* ============================================================
+   about.css — About Section
+   Rehan Hussain Portfolio
+   ============================================================ */
+
+.about {
+  background: var(--bg-2);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 80px;
+  align-items: start;
+}
+
+/* ── TEXT ── */
+.about-text p {
+  font-size: 16px;
+  color: var(--text-muted);
+  line-height: 1.85;
+  margin-bottom: 20px;
+  font-weight: 300;
+}
+
+.about-lead {
+  font-size: 18px !important;
+  color: var(--text) !important;
+  font-weight: 400 !important;
+  line-height: 1.7 !important;
+}
+
+.about-text strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.about-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.meta-chip {
+  font-size: 13px;
+  padding: 7px 14px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-pill);
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  transition: border-color var(--t-base), color var(--t-base);
+}
+
+.meta-chip:hover {
+  border-color: var(--accent);
+  color: var(--text);
+}
+
+/* ── RIGHT COLUMN ── */
+.about-right {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* Card Stack */
+.about-card-stack {
+  position: relative;
+  height: 200px;
+}
+
+.stack-card {
+  position: absolute;
+  left: 0;
+  right: 0;
+  border-radius: var(--r-lg);
+  border: 1px solid var(--border);
+}
+
+.stack-card-back {
+  background: var(--bg-card);
+  top: 16px;
+  bottom: -16px;
+  opacity: 0.4;
+  transform: rotate(3deg);
+}
+
+.stack-card-mid {
+  background: var(--bg-card);
+  top: 8px;
+  bottom: -8px;
+  opacity: 0.7;
+  transform: rotate(1.5deg);
+}
+
+.stack-card-front {
+  background: var(--bg-card-2);
+  top: 0;
+  bottom: 0;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: var(--shadow-card);
+}
+
+.avatar-initials {
+  width: 48px;
+  height: 48px;
+  background: var(--accent-glow);
+  border: 1px solid var(--accent);
+  border-radius: var(--r-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 16px;
+  color: var(--accent);
+  letter-spacing: -0.02em;
+  margin-bottom: 4px;
+}
+
+.stack-name {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.stack-school {
+  font-size: 13px;
+  color: var(--text-muted);
+  font-weight: 300;
+}
+
+.stack-badge {
+  display: inline-block;
+  margin-top: 4px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent);
+  background: var(--accent-glow);
+  border: 1px solid rgba(110,231,183,0.2);
+  padding: 3px 10px;
+  border-radius: var(--r-pill);
+}
+
+/* Timeline */
+.about-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.tl-item {
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+  align-items: start;
+}
+
+.tl-year {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--accent);
+  padding-top: 2px;
+}
+
+.tl-event {
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.tl-future .tl-year {
+  color: var(--accent-2);
+}
+
+.tl-future .tl-event {
+  color: var(--text);
+  font-weight: 500;
+}

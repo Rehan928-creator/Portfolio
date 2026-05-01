@@ -1,0 +1,68 @@
+/* ============================================================
+   animations.css — Keyframes & Scroll Reveal Classes
+   Rehan Hussain Portfolio
+   ============================================================ */
+
+/* ── KEYFRAMES ── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes slideRight {
+  from { opacity: 0; transform: translateX(-20px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes skillFill {
+  from { width: 0; }
+  to   { width: var(--w); }
+}
+
+@keyframes blobFloat {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33%       { transform: translate(30px, -20px) scale(1.05); }
+  66%       { transform: translate(-20px, 20px) scale(0.97); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.4; }
+}
+
+@keyframes scrollBar {
+  0%   { transform: scaleY(0); transform-origin: top; }
+  50%  { transform: scaleY(1); transform-origin: top; }
+  51%  { transform: scaleY(1); transform-origin: bottom; }
+  100% { transform: scaleY(0); transform-origin: bottom; }
+}
+
+/* ── HERO ENTRANCE (delay cascade) ── */
+.anim-1 { opacity: 0; animation: fadeUp 0.7s ease forwards 0.1s; }
+.anim-2 { opacity: 0; animation: fadeUp 0.7s ease forwards 0.25s; }
+.anim-3 { opacity: 0; animation: fadeUp 0.7s ease forwards 0.4s; }
+.anim-4 { opacity: 0; animation: fadeUp 0.7s ease forwards 0.55s; }
+.anim-5 { opacity: 0; animation: fadeUp 0.7s ease forwards 0.7s; }
+.anim-6 { opacity: 0; animation: fadeUp 0.7s ease forwards 0.9s; }
+
+/* ── SCROLL REVEAL (applied via JS) ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+.reveal-delay-4 { transition-delay: 0.4s; }

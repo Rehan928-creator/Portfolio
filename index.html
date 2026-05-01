@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rehan Hussain — Aspiring Computer Science Engineer, developer, and tech enthusiast." />
+  <title>Rehan Hussain — Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+<link rel="stylesheet" href="tokens.css" />
+<link rel="stylesheet" href="animations.css" />
+<link rel="stylesheet" href="layout.css" />
+<link rel="stylesheet" href="hero.css" />
+<link rel="stylesheet" href="about.css" />
+<link rel="stylesheet" href="projects.css" />
+<link rel="stylesheet" href="contact.css" />
+<link rel="stylesheet" href="responsive.css" />
+
+</head>
+<body>
+
+  <!-- ── CURSOR ── -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- ══════════════════════════════════
+       NAV
+  ══════════════════════════════════ -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">RH<span class="nav-logo-dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about"    class="nav-link">About</a></li>
+      <li><a href="#skills"   class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact"  class="nav-link">Contact</a></li>
+    </ul>
+    <a href="https://github.com/rehan928-creator" target="_blank" rel="noopener" class="nav-cta">GitHub ↗</a>
+    <button class="nav-burger" id="navBurger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about"    class="mob-link">About</a></li>
+      <li><a href="#skills"   class="mob-link">Skills</a></li>
+      <li><a href="#projects" class="mob-link">Projects</a></li>
+      <li><a href="#contact"  class="mob-link">Contact</a></li>
+      <li><a href="https://github.com/rehan928-creator" target="_blank" class="mob-link">GitHub ↗</a></li>
+    </ul>
+  </div>
+
+
+  <!-- ══════════════════════════════════
+       HERO
+  ══════════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg-grid" aria-hidden="true"></div>
+    <div class="hero-blob hero-blob-1" aria-hidden="true"></div>
+    <div class="hero-blob hero-blob-2" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-tag anim-1">
+        <span class="tag-dot"></span>
+        Available for opportunities
+      </div>
+
+      <h1 class="hero-name anim-2">
+        Rehan<br><em>Hussain</em>
+      </h1>
+
+      <p class="hero-role anim-3">
+        <span class="role-line">Aspiring CS Engineer</span>
+        <span class="role-sep">·</span>
+        <span class="role-line">Web Developer</span>
+        <span class="role-sep">·</span>
+        <span class="role-line">Problem Solver</span>
+      </p>
+
+      <p class="hero-bio anim-4">
+        Fresh out of Class 12 and diving headfirst into Computer Science — building things,
+        breaking things, and learning everything in between.
+      </p>
+
+      <div class="hero-actions anim-5">
+        <a href="#projects" class="btn btn-primary">See My Work</a>
+        <a href="#contact"  class="btn btn-ghost">Get in Touch</a>
+      </div>
+
+      <div class="hero-scroll anim-6" aria-hidden="true">
+        <span class="scroll-label">scroll</span>
+        <span class="scroll-bar"></span>
+      </div>
+    </div>
+
+    <div class="hero-side anim-5">
+      <div class="hero-card">
+        <div class="card-tag">Currently Learning</div>
+        <ul class="card-list">
+          <li><span class="bullet">▸</span> Data Structures &amp; Algorithms</li>
+          <li><span class="bullet">▸</span> HTML &amp; CSS (Deep dive)</li>
+          <li><span class="bullet">▸</span> JavaScript</li>
+          <li><span class="bullet">▸</span> C++ fundamentals</li>
+        </ul>
+        <div class="card-footer">
+          <span class="card-stat">Class 10 Score</span>
+          <span class="card-num">91<small>%</small></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       ABOUT
+  ══════════════════════════════════ -->
+  <section class="about section-pad" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-index">01</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="about-lead">
+            Hey! I'm Rehan — a tech-obsessed 18-year-old from Bihar who just wrapped up
+            Class 12 at <strong>Radiant International School</strong> and is now chasing
+            a dream of studying Computer Science Engineering.
+          </p>
+          <p>
+            My curiosity for technology didn't start in a classroom — it started the first time
+            I opened a browser's developer tools and realized that every website I'd ever
+            visited was just lines of code waiting to be understood. That moment hooked me.
+          </p>
+          <p>
+            Since then I've been exploring everything I can get my hands on: HTML & CSS to
+            build things on the web, JavaScript to make them interactive, the command line
+            to feel like a hacker (honestly), and now diving into DSA to actually think like
+            a real engineer.
+          </p>
+          <p>
+            I build small projects — not because they're impressive yet, but because the act
+            of building teaches me more in an afternoon than a week of reading ever could.
+            I'm looking forward to joining a CS program where I can go deeper, collaborate,
+            and eventually work on things that actually matter.
+          </p>
+
+          <div class="about-meta">
+            <div class="meta-chip">📍 Bihar, India</div>
+            <div class="meta-chip">🎓 Class 12 Passed — 2025</div>
+            <div class="meta-chip">🚀 Targeting B.Tech CSE</div>
+            <div class="meta-chip">✉️ hussainrehan170@gmail.com</div>
+          </div>
+        </div>
+
+        <div class="about-right">
+          <div class="about-card-stack">
+            <div class="stack-card stack-card-back"></div>
+            <div class="stack-card stack-card-mid"></div>
+            <div class="stack-card stack-card-front">
+              <div class="avatar-initials">RH</div>
+              <div class="stack-name">Rehan Hussain</div>
+              <div class="stack-school">Radiant International School</div>
+              <div class="stack-badge">10th · 91%</div>
+            </div>
+          </div>
+
+          <div class="about-timeline">
+            <div class="tl-item">
+              <span class="tl-year">2023</span>
+              <span class="tl-event">Scored 91% in CBSE Class 10 Boards</span>
+            </div>
+            <div class="tl-item">
+              <span class="tl-year">2024</span>
+              <span class="tl-event">Started learning HTML, CSS &amp; JavaScript</span>
+            </div>
+            <div class="tl-item">
+              <span class="tl-year">2025</span>
+              <span class="tl-event">Completed Class 12 · Built first GitHub projects</span>
+            </div>
+            <div class="tl-item tl-future">
+              <span class="tl-year">Next</span>
+              <span class="tl-event">B.Tech in Computer Science Engineering</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       SKILLS
+  ══════════════════════════════════ -->
+  <section class="skills section-pad" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-index">02</span>
+        <h2 class="section-title">Skills &amp; Interests</h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <!-- Technical Skills -->
+        <div class="skills-col">
+          <h3 class="skills-col-title">Technical Skills</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">HTML &amp; CSS</span>
+                <span class="skill-level">Comfortable</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">JavaScript</span>
+                <span class="skill-level">Learning</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="--w:50%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">C++ / DSA</span>
+                <span class="skill-level">Beginner</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="--w:35%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">Command Line</span>
+                <span class="skill-level">Comfortable</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="--w:60%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">Git &amp; GitHub</span>
+                <span class="skill-level">Learning</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="--w:55%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">Problem Solving</span>
+                <span class="skill-level">Growing</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="--w:65%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interests -->
+        <div class="skills-col">
+          <h3 class="skills-col-title">Interests</h3>
+          <div class="interest-grid">
+            <div class="interest-card">
+              <span class="interest-icon">🧠</span>
+              <span class="interest-name">Data Structures<br>&amp; Algorithms</span>
+            </div>
+            <div class="interest-card">
+              <span class="interest-icon">🌐</span>
+              <span class="interest-name">Web Development</span>
+            </div>
+            <div class="interest-card">
+              <span class="interest-icon">🤖</span>
+              <span class="interest-name">Artificial Intelligence</span>
+            </div>
+            <div class="interest-card">
+              <span class="interest-icon">🔐</span>
+              <span class="interest-name">Cybersecurity</span>
+            </div>
+            <div class="interest-card">
+              <span class="interest-icon">☁️</span>
+              <span class="interest-name">Cloud Computing</span>
+            </div>
+            <div class="interest-card">
+              <span class="interest-icon">📱</span>
+              <span class="interest-name">App Development</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       PROJECTS
+  ══════════════════════════════════ -->
+  <section class="projects section-pad" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-index">03</span>
+        <h2 class="section-title">Projects</h2>
+        <p class="section-sub">Small builds. Real learning. Every line written by hand.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1: Calculator -->
+        <article class="project-card">
+          <div class="project-num">01</div>
+          <div class="project-tag">JavaScript · HTML · CSS</div>
+          <h3 class="project-name">Calculator App</h3>
+          <p class="project-desc">
+            A fully functional calculator built from scratch. This was one of my first
+            real JavaScript projects — handling operations, edge cases like division by zero,
+            and keyboard support. Clean UI with responsive button layout.
+          </p>
+          <ul class="project-highlights">
+            <li>Real-time expression evaluation</li>
+            <li>Keyboard input support</li>
+            <li>Error handling &amp; edge cases</li>
+          </ul>
+          <div class="project-footer">
+            <a href="https://rehan928-creator.github.io/Calculator-ai/" target="_blank" rel="noopener" class="project-link">Live Demo ↗</a>
+          </div>
+        </article>
+
+        <!-- Project 2: Stopwatch -->
+        <article class="project-card">
+          <div class="project-num">02</div>
+          <div class="project-tag">JavaScript · HTML · CSS</div>
+          <h3 class="project-name">Stopwatch</h3>
+          <p class="project-desc">
+            A precision stopwatch with start, stop, and reset functionality. Built to
+            deepen my understanding of JavaScript timing functions, DOM manipulation,
+            and clean state management — all without any libraries.
+          </p>
+          <ul class="project-highlights">
+            <li>Millisecond-level accuracy</li>
+            <li>Lap recording feature</li>
+            <li>Pure vanilla JS — no libraries</li>
+          </ul>
+          <div class="project-footer">
+            <a href="https://rehan928-creator.github.io/StopWatch/" target="_blank" rel="noopener" class="project-link">Live Demo ↗</a>
+          </div>
+        </article>
+
+        <!-- Project 3: Cake Recipe -->
+        <article class="project-card project-card-wide">
+          <div class="project-num">03</div>
+          <div class="project-tag">HTML · CSS · Design</div>
+          <h3 class="project-name">Cake Recipe Website</h3>
+          <p class="project-desc">
+            An editorial-style recipe website for a Golden Vanilla Cake. This project
+            was all about design and CSS craft — split hero layout, custom CSS cake
+            illustration with animation, modular stylesheet architecture, and full
+            mobile responsiveness. The entire codebase is professionally separated into
+            individual CSS files per section.
+          </p>
+          <ul class="project-highlights">
+            <li>8 modular CSS files — professional architecture</li>
+            <li>CSS-only animated cake illustration</li>
+            <li>Fully responsive &amp; print-friendly</li>
+          </ul>
+          <div class="project-footer">
+            <a href="https://rehan928-creator.github.io/cake-recipe/" target="_blank" rel="noopener" class="project-link">Live Demo ↗</a>
+          </div>
+        </article>
+
+        <!-- Project 4: Portfolio -->
+        <article class="project-card project-card-wide">
+          <div class="project-num">04</div>
+          <div class="project-tag">HTML · CSS · JavaScript</div>
+          <h3 class="project-name">Personal Portfolio</h3>
+          <p class="project-desc">
+            The very website you're looking at right now. Designed and built entirely
+            by hand — custom cursor, scroll animations, modular file structure, and a
+            clean dark aesthetic. My most complete project to date, and the one I'm most
+            proud of.
+          </p>
+          <ul class="project-highlights">
+            <li>Custom animated cursor</li>
+            <li>Scroll-triggered reveal animations</li>
+            <li>Fully separated HTML / CSS / JS</li>
+          </ul>
+          <div class="project-footer">
+            <a href="https://github.com/rehan928-creator" target="_blank" rel="noopener" class="project-link">GitHub ↗</a>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="projects-more">
+        <a href="https://github.com/rehan928-creator" target="_blank" rel="noopener" class="btn btn-ghost">
+          View All on GitHub ↗
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       CONTACT
+  ══════════════════════════════════ -->
+  <section class="contact section-pad" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-index">04</span>
+        <h2 class="section-title">Get in Touch</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-left">
+          <p class="contact-lead">
+            Whether you're a recruiter, a fellow student, or just someone who
+            wants to talk tech — my inbox is always open.
+          </p>
+          <p class="contact-sub">
+            I'm currently looking for college admissions, internship opportunities,
+            and open-source collaboration. If you think we can build something
+            cool together, let's talk.
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:hussainrehan170@gmail.com" class="contact-item">
+              <span class="contact-icon">✉</span>
+              <div>
+                <div class="contact-label">Email</div>
+                <div class="contact-val">hussainrehan170@gmail.com</div>
+              </div>
+            </a>
+            <a href="https://github.com/rehan928-creator" target="_blank" rel="noopener" class="contact-item">
+              <span class="contact-icon">⌥</span>
+              <div>
+                <div class="contact-label">GitHub</div>
+                <div class="contact-val">rehan928-creator</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-right">
+          <form class="contact-form" id="contactForm" onsubmit="handleFormSubmit(event)">
+            <div class="form-group">
+              <label class="form-label" for="name">Your Name</label>
+              <input class="form-input" type="text" id="name" name="name" placeholder="e.g. Priya Sharma" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="email">Your Email</label>
+              <input class="form-input" type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="message">Message</label>
+              <textarea class="form-input form-textarea" id="message" name="message" placeholder="Hey Rehan, I wanted to reach out about..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">Send Message</button>
+            <p class="form-note" id="formNote"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       FOOTER
+  ══════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">RH<span>.</span></div>
+      <p class="footer-copy">Designed &amp; built by Rehan Hussain · 2025</p>
+      <p class="footer-copy footer-sub">Made with curiosity, coffee, and a lot of Stack Overflow.</p>
+    </div>
+  </footer>
+
+
+  <!-- JavaScript -->
+  <script src="js/cursor.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>

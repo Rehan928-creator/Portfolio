@@ -1,0 +1,76 @@
+/* ============================================================
+   responsive.css — Breakpoints & Mobile Overrides
+   Rehan Hussain Portfolio
+   ============================================================ */
+
+/* ── TABLET (max 960px) ── */
+@media (max-width: 960px) {
+
+  /* Nav */
+  .nav-links, .nav-cta { display: none; }
+  .nav-burger { display: flex; }
+
+  /* Hero */
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 100px 24px 60px;
+    gap: 40px;
+  }
+
+  .hero-side { order: -1; }
+
+  /* About */
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  /* Skills */
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  /* Projects */
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card-wide {
+    grid-column: auto;
+    flex-direction: column;
+  }
+
+  /* Contact */
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+}
+
+/* ── MOBILE (max 600px) ── */
+@media (max-width: 600px) {
+
+  .container { padding: 0 20px; }
+  .section-pad { padding: 80px 0; }
+
+  .hero-actions { flex-direction: column; }
+  .hero-actions .btn { text-align: center; }
+
+  .about-meta { gap: 8px; }
+
+  .interest-grid { grid-template-columns: 1fr; }
+
+  .nav { padding: 16px 20px; }
+}
+
+/* ── REDUCED MOTION ── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .cursor, .cursor-dot { display: none; }
+  body { cursor: auto; }
+}
